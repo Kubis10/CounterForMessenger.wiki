@@ -62,7 +62,7 @@ You shouldn't change the value after #:, as it stays the same for every language
 Edit only strings with Main.py title (to 190 line).
 Also, be aware, that I code on daily basis, so it is possible that you may have outdated version of source file. But don't worry - we will resolve conflicts in differencies in files together.
 
-Now it's time to translate every single value according to template you have copied. You don't need to change anything in code, as it is automated for detecting new translation files.
+Now it's time to translate every single value according to template you have copied. You don't need to change anything in code, as it will be automated for detecting new translation files.
 
 Creating a pull request
 After you completed your translation, you need to create a pull request for me to review it. If everything will be good, your language will become avaiable in next update!
