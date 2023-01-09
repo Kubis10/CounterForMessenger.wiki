@@ -1,4 +1,6 @@
 # Welcome to the CTM wiki!
+![image](https://user-images.githubusercontent.com/50967586/211427018-954493f0-e12a-43d2-b562-6cef2bd07f78.png)
+
 ## What is Counter For Messenger?
 CTM is free open source counter for messenger messages. 
 
