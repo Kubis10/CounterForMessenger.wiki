@@ -3,7 +3,7 @@ If you enjoy using my application or would like to make your first contribution 
 
 Since v1.1.0 I have added multi-language support for my application, so it is time to access wider audience.
 
-For now (09.01.2023) only polish and english languages are supported. I wish that my app would be more accessible for people from another countries. So if you are interested in translating my app, here's a guide how to do it.
+For now (09.10.2023) only Polish, English and Greek languages are supported. I wish that my app would be more accessible for people from another countries. So if you are interested in translating my app, here's a guide how to do it.
 
 Forking project and choosing your language tag
 First thing you have to do, is to make a fork of my project. You can do that, by clicking this icon on your screen:
@@ -12,55 +12,37 @@ First thing you have to do, is to make a fork of my project. You can do that, by
 
 Then, a clone of my project will appear in your profile. It will be named after your username, e.g.: User/CounterForMessenger.
 
-After successfully cloning my project, navigate to this specific location in files:
+After successfully cloning my project, navigate to this specific location in files in "langs" folder:
 
-![image](https://user-images.githubusercontent.com/50967586/211420230-c7cac808-569a-4e87-a072-82edc90676bb.png)
+![image](https://github.com/Kubis10/CounterForMessenger/assets/50967586/788f0872-af77-4c92-b4ca-ca1aff8be618)
 
-As you can see on the picture, there are two folders named: language/LC_MESSAGES.
+As you can see on the picture, there are three files named: [language].py
 
 So what now?
 
-Choose a language that you want to translate to. Then go to this site: [Oracle Language Tags](https://www.oracle.com/java/technologies/javase/java8locales.html) and find your language.
+Choose a language that you want to translate to.
 
-For polish, language tag is pl-PL, for american english language tag is en-US and so on.
+Now, create copy of one the already existing file (I recommend using English), and change name of it to your language.
 
-Now, create copy of one the already existing folder (I recommend using english), and put chosen langauge tag in lower case.
+For example, German language translation file, would be named as follows: Deutschland.py
 
-For example, German language translation file, would be named as follows: de-DE/LC_MESSAGES.
-
-Now you are fully prepared to translate created folder and file in it.
+Now you are fully prepared to translate file in it.
 
 Translating Guidelines
-When you open one of the files (I will use english in order to explain), you will notice specific pairs under file and line of code:
-```po
-#: Main.py:17
-msgid "Ładowanie..."
-msgstr "Loading..."
-
-#: Main.py:23
-msgid "Ładowanie konwersacji 0/"
-msgstr "Loading conversation 0/"
-
-#: Main.py:59 Main.py:246
-msgid "Czat Prywatny"
-msgstr "Chat"
-
-#: Main.py:61 Main.py:248 Main.py:266
-msgid "Grupa"
-msgstr "Group"
-
-#: Main.py:93
-msgid "znaleziono: "
-msgstr "found: "
+When you open one of the files (I will use english in order to explain), you will notice specific key = value pairs
+```py
+TITLE_APP_NAME = 'Counter for messenger'
+TITLE_NOT_APPLICABLE = 'N/A'
+TITLE_INITIAL_CONFIG = 'Initial configuration'
+TITLE_GIVE_INBOX = 'Indicate inbox folder'
+TITLE_NO_SELECTION = 'None selected'
 ...
 ```
 
-There are three main things, that you need to follow:
+There are two main things, that you need to follow:
 
-Do not change the first value after msgid, only the value after msgstr!
-You shouldn't change the value after #:, as it stays the same for every language.
-Edit only strings with Main.py title (to 190 line).
-Also, be aware, that I code on daily basis, so it is possible that you may have outdated version of source file. But don't worry - we will resolve conflicts in differencies in files together.
+Do not change the first value written in caps, only the value after "="!
+Also, be aware, that I code on daily basis, so it is possible that you may have an outdated version of source file. But don't worry - we will resolve conflicts in differences in files together.
 
 Now it's time to translate every single value according to template you have copied. You don't need to change anything in code, as it will be automated for detecting new translation files.
 
